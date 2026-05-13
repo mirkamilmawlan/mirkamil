@@ -1,0 +1,16 @@
+# 虚拟环境（常见命名）
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+
+# macOS
+.DS_Store
+
+# 运行截图（可选：保留 output 目录但忽略 PNG）
+output/*.png
